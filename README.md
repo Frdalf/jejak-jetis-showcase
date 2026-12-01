@@ -58,4 +58,5 @@ Saya menangani **seluruh pengembangan teknis**; desain visual dikerjakan oleh an
 ## Kredit
 
 - Klien: Pokdarwis Kampung Batik Jetis, Sidoarjo
+- Desain UI: tim desain
 - Development & Deployment: Farid Al Farizi
